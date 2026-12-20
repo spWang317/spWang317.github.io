@@ -593,6 +593,13 @@ export const books: {
   summary?: L;
 }[] = [
   {
+    title: { ko: '얼굴', en: 'Faces' },
+    role: { ko: '공저', en: 'Co-author' },
+    publisher: { ko: '파도', en: 'Pado' },
+    year: '2026.12',
+    href: 'https://product.kyobobook.co.kr/detail/S000222235428',
+  },
+  {
     title: { ko: '불안', en: 'Anxiety' },
     role: { ko: '공저', en: 'Co-author' },
     publisher: { ko: '파도', en: 'Pado' },
